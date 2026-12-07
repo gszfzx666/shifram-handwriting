@@ -14,6 +14,16 @@
 - **超级 DIY**：上传自己的稿纸/表格，框选区域逐块填写，支持自动扩页。
 - **双版本**：桌面版（原生窗口，双击即用）与浏览器版。
 
+
+## 📦 桌面版下载（轻量版）
+
+不想跑源码？直接下载打包好的 exe：
+
+- **[拾帧手写体转换 · 轻量版（45 MB）](https://github.com/gszfzx666/shifram-handwriting/releases/tag/lite-v1.0)** — 单文件 exe，含官网真迹字体与成品示例，双击即用，免安装。
+- 完整版（134 MB，含离线 OCR）见 [Releases](https://github.com/gszfzx666/shifram-handwriting/releases) 页面。
+
+轻量版去掉了离线 OCR 模型，只保留打字转换功能；只想打字出图的话用轻量版就够了。
+
 ## 🚀 运行
 
 **桌面版**：双击 `拾帧工具.exe`，弹出独立软件窗口即可使用（需 Windows 10/11 64 位，自带或安装 WebView2 运行库）。
